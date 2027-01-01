@@ -1,0 +1,39 @@
+# Build output
+build/
+*.o
+*.obj
+*.so
+*.a
+*.d
+*.out
+
+# CMake / CLion
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+.idea/
+
+# clangd / bear
+compile_commands.json
+.cache/
+
+# Neovim / Vim
+*.swp
+*.swo
+*~
+Session.vim
+
+# Debugger
+.gdb_history
+core
+core.*
+
+# Profiling and Valgrind
+perf.data*
+vgcore.*
+callgrind.out.*
+
+# Handmade Hero assets 
+data/
+*.hha
+*.zip
